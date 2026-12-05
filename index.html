@@ -6,7 +6,23 @@
 <title>Keepsy: keeps growing folders from filling up your storage</title>
 <meta name="description" content="Keepsy for Windows deletes old files automatically in folders that keep growing, such as security camera recordings. Free, or Keepsy Pro for $19 one time.">
 <link rel="icon" href="/keepsy/favicon.ico">
+<link rel="alternate" hreflang="he" href="/he/">
 <link rel="stylesheet" href="/keepsy/assets/site.css">
+<style>
+  .links { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+  .group h2 { font-size: 15px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); text-align: start; margin: 0 0 10px; }
+  .row { display: flex; align-items: center; gap: 14px; padding: 14px 16px; margin-bottom: 10px; text-decoration: none; color: var(--text);
+         background: var(--card); border: 1px solid var(--line); border-radius: 12px; transition: border-color .15s, transform .15s, background .15s; }
+  .row:hover, .row:focus-visible { border-color: var(--indigo); background: var(--indigo-soft); transform: translateY(-1px); outline: none; }
+  .row .ic { flex: none; width: 40px; height: 40px; border-radius: 10px; background: var(--indigo-soft); display: grid; place-items: center; }
+  .row .ic svg { width: 21px; height: 21px; stroke: var(--indigo); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .row .tx { flex: 1; min-width: 0; }
+  .row strong { display: block; font-size: 16px; }
+  .row span.sub { display: block; font-size: 14px; color: var(--muted); }
+  .row .go { flex: none; color: var(--muted); font-size: 20px; }
+  .row:hover .go { color: var(--indigo); }
+  [dir="rtl"] .row .go { transform: scaleX(-1); }
+</style>
 </head>
 <body>
 <header class="top">
@@ -14,12 +30,12 @@
     <a class="brand" href="/keepsy/"><img src="/keepsy/assets/keepsy-64.png" alt="">Keepsy</a>
     <nav>
       <a href="/keepsy/#pricing">Pricing</a>
-      <a class="lang" href="/keepsy/he/" lang="he">עברית</a>
+      <a class="lang" href="/he/" lang="he">עברית</a>
     </nav>
   </div>
 </header>
 <main>
-<section class="hero">
+<section class="hero" style="padding-bottom:40px">
   <div class="wrap" style="max-width:720px">
     <img class="logo" src="/keepsy/assets/keepsy-logo.svg" alt="Keepsy logo">
     <h1>Keepsy</h1>
@@ -29,12 +45,33 @@
   </div>
 </section>
 
-<section class="alt">
-  <div class="wrap" style="max-width:820px">
-    <div class="grid">
-      <div class="card"><h3>Product and pricing</h3><p><a href="/keepsy/">Keepsy website</a><br><a href="/keepsy/#pricing">Pricing: Free and Pro ($19)</a><br><a href="/keepsy/buy.html">Buy Keepsy Pro</a></p></div>
-      <div class="card"><h3>Policies</h3><p><a href="/keepsy/terms.html">Terms of use</a><br><a href="/keepsy/privacy.html">Privacy policy</a><br><a href="/keepsy/refund.html">Refund policy (14 days)</a></p></div>
-      <div class="card" dir="rtl" lang="he"><h3>בעברית</h3><p><a href="/keepsy/he/">אתר קיפסי</a><br><a href="/keepsy/he/terms.html">תנאי שימוש</a> · <a href="/keepsy/he/privacy.html">פרטיות</a><br><a href="/keepsy/he/refund.html">מדיניות החזרים</a></p></div>
+<section class="alt" style="padding-top:40px">
+  <div class="wrap" style="max-width:900px">
+    <div class="links">
+      <div class="group">
+        <h2>Product and pricing</h2>
+        <a class="row" href="/keepsy/">
+          <span class="ic"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span>
+          <span class="tx"><strong>Keepsy website</strong><span class="sub">What it does, safety, download</span></span><span class="go">&rarr;</span></a>
+        <a class="row" href="/keepsy/#pricing">
+          <span class="ic"><svg viewBox="0 0 24 24"><path d="M20 12l-8 8-9-9V3h8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></span>
+          <span class="tx"><strong>Pricing</strong><span class="sub">Free, or Pro for $19 one time</span></span><span class="go">&rarr;</span></a>
+        <a class="row" href="/keepsy/buy.html">
+          <span class="ic"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span>
+          <span class="tx"><strong>Buy Keepsy Pro</strong><span class="sub">Secure checkout by Paddle</span></span><span class="go">&rarr;</span></a>
+      </div>
+      <div class="group">
+        <h2>Policies</h2>
+        <a class="row" href="/keepsy/terms.html">
+          <span class="ic"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7M9 8h3"/></svg></span>
+          <span class="tx"><strong>Terms of use</strong><span class="sub">License, warranty, governing law</span></span><span class="go">&rarr;</span></a>
+        <a class="row" href="/keepsy/privacy.html">
+          <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></span>
+          <span class="tx"><strong>Privacy policy</strong><span class="sub">Keepsy collects nothing about you</span></span><span class="go">&rarr;</span></a>
+        <a class="row" href="/keepsy/refund.html">
+          <span class="ic"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg></span>
+          <span class="tx"><strong>Refund policy</strong><span class="sub">Full refund within 14 days</span></span><span class="go">&rarr;</span></a>
+      </div>
     </div>
   </div>
 </section>
@@ -43,9 +80,7 @@
   <div class="wrap">
     <a class="brand" href="/keepsy/"><img src="/keepsy/assets/keepsy-64.png" alt="">Keepsy</a>
     <span>Sold by Desaley Keepsy · <a href="mailto:keepsy.autocleaner@gmail.com">keepsy.autocleaner@gmail.com</a></span>
-    <a href="/keepsy/terms.html">Terms of use</a>
-    <a href="/keepsy/privacy.html">Privacy</a>
-    <a href="/keepsy/refund.html">Refund policy</a>
+    <a href="/he/" lang="he">עברית</a>
   </div>
 </footer>
 </body>
